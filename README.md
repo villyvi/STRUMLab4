@@ -62,3 +62,25 @@ assistant("Зроби огляд даних та перевір пропуски
 assistant("Запропонуй гіпотези на основі даних")
 assistant("Покажи воронку подій")
 assistant("Зроби аналіз power users")
+
+### Приклад 2
+assistant("Зроби огляд даних та перевір пропуски")
+print("-" * 50)
+
+Запит: Зроби огляд даних та перевір пропуски
+
+Автоматичний EDA (42121 рядків, 8 колонок)
+
+- Дублікатів рядків: 0
+- Пропуски: {'event_params': 16379, 'registration_date': 103, 'country': 103, 'platform': 103, 'marketing_channel': 103}
+- Типи колонок: `user_id` (float64), `event_name` (string), `event_timestamp` (str), `event_params` (string), `registration_date` (str), `country` (string), `platform` (str), `marketing_channel` (string)
+- `event_name`: унікальних значень — 8, топ-3 — `{'view_content': 24386, 'open_app': 12209, 'registration': 4003}`
+- `event_timestamp`: унікальних значень — 41632, топ-3 — `{'2026-02-08 23:45:45': 3, '2026-07-25 13:54:43': 3, '2026-01-22 05:13:51': 3}`
+- `event_params`: унікальних значень — 10, топ-3 — `{nan: 16379, 'content_type=course': 4998, 'content_type=article': 4984}`
+- `registration_date`: унікальних значень — 394, топ-3 — `{'2026-03-08': 359, '2026-01-17': 329, '2026-05-21': 319}`
+- `country`: унікальних значень — 22, топ-3 — `{'UA': 10622, 'PL': 4421, 'DE': 3751}`
+- `platform`: унікальних значень — 3, топ-3 — `{'iOS': 21148, 'Android': 20271, 'unknown': 599}`
+- `marketing_channel`: унікальних значень — 7, топ-3 — `{'organic': 12283, 'google_ads': 9028, 'facebook_ads': 7723}`
+
+<img width="1547" height="307" alt="image" src="https://github.com/user-attachments/assets/86c8465c-8a8f-4674-bd02-22d1581dea44" />
+
